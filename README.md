@@ -17,7 +17,7 @@
 
 ## What we do
 
-UrbanVue B.V. is a Dutch AI startup based in Rotterdam. We analyse street imagery against the **CROW Kwaliteitscatalogus Openbare Ruimte 2023** (CROW KOR 2023) for Dutch municipalities, contractors, and asset managers.
+**UrbanVue B.V.** is a Dutch AI startup based in Rotterdam. We analyse street imagery against the CROW Kwaliteitscatalogus Openbare Ruimte 2023 (KOR 2023) for Dutch municipalities, contractors, and asset managers.
 
 Our computer vision models detect:
 
