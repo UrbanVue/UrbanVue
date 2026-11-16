@@ -57,7 +57,7 @@ management system.
 
 ## Privacy by design
 
-- Persons and license plates are detected and pixelated automatically, before analysis
+- Persons and license plates are anonymised automatically and with high accuracy, before analysis
 - Raw imagery is deleted automatically within **24 hours**, anonymised frames after **30 days**
 - All servers are located in the European Economic Area (EEA)
 - Models are trained on anonymised data only
