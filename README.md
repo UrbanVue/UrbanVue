@@ -2,12 +2,12 @@
 
 # UrbanVue
 
-### AI for public space management
+### AI inspection of public space, above and below ground
 
-**We make the quality of public space measurable with computer vision.**
-*AI kijkt, jij beslist.*
+**We spot damage and pollution in street and sewer imagery automatically, with the location and the evidence attached.**
+*AI sees, you decide.*
 
-[![Website](https://img.shields.io/badge/Website-urbanvue.nl-1c5ee7?style=flat-square)](https://urbanvue.nl)
+[![Website](https://img.shields.io/badge/Website-urbanvue.nl-0F766E?style=flat-square)](https://urbanvue.nl)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-UrbanVue-0077b5?style=flat-square&logo=linkedin)](https://www.linkedin.com/company/urbanvue-bv)
 [![YouTube](https://img.shields.io/badge/YouTube-@urbanvue--bv-ff0000?style=flat-square&logo=youtube)](https://www.youtube.com/@urbanvue-bv)
 
@@ -17,37 +17,60 @@
 
 ## What we do
 
-**UrbanVue B.V.** is a Dutch AI startup based in Rotterdam. We analyse street imagery against the CROW Kwaliteitscatalogus Openbare Ruimte 2023 (KOR 2023) for Dutch municipalities, contractors, and asset managers.
+**UrbanVue B.V.** is a Dutch AI company based in Rotterdam. We inspect public space for
+municipalities, contractors and asset managers: every street, every month, instead of a
+sample of measuring points per quarter.
 
-Our computer vision models detect:
+Every finding comes with the image and its location, so each judgement can be checked on
+the photo. Our own quality rating runs from A to D.
 
-- Litter and waste accumulation (zwerfafval, naastplaatsingen)
-- Weed growth (onkruidgroei) on pavement and verges
-- Graffiti and visual pollution
-- Leaning street furniture (scheefstand)
-- Blocked or damaged gullies (verstopte kolken)
-- Pavement and asphalt damage
-- Other CROW-defined deviations
+### Sewers
 
-Results appear on interactive dashboards and integrate directly with municipal reporting systems such as **Signalen**.
+The model reviews CCTV inspection footage and suggests defect codes from EN 13508-2:
+cracks and fractures, root intrusion, infiltration, deposits, connections and surface
+damage. The inspector decides. *(proof of concept)*
+
+### Roads
+
+Asphalt damage, loose tiles, road markings and traffic signs, from regular driving footage.
+
+### Litter
+
+Litter, bulky waste, waste left next to containers (bijplaatsing) and graffiti.
+
+Also available: weeds, root heave and leaf litter in green areas, and the lean and
+condition of poles, signs and lampposts.
+
+## No car needed
+
+Use existing imagery or capture it yourself:
+
+- **By car:** a fixed action camera on the vehicle
+- **By bicycle:** a camera on the handlebar, around 15 km/h, about one photo every 4 m
+- **On foot:** the UrbanVue Camera app, one photo every 10 m
+
+## From finding to action
+
+Results appear on a map in the [UrbanVue Platform](https://app.urbanvue.nl). From there a
+finding becomes a report in **Signalen**, or an export to your own GIS or asset
+management system.
 
 ## Privacy by design
 
-All street imagery is automatically anonymised before analysis:
+- Persons and license plates are detected and pixelated automatically, before analysis
+- Raw imagery is deleted automatically within **24 hours**, anonymised frames after **30 days**
+- All servers are located in the European Economic Area (EEA)
+- Models are trained on anonymised data only
+- Information security is set up following the structure of ISO 27001:2022 (not certified)
 
-- Faces, persons, and license plates are detected and pixelated via a **panoptic segmentation model**
-- Raw (non-anonymised) imagery is automatically deleted within **24 hours**
-- Anonymised frames are deleted after **30 days**
-- All servers are hosted within the European Economic Area (EER)
-- A formal **DPIA** is conducted and maintained
-
-GDPR-compliant from input to output.
+Details: [privacy statement](https://urbanvue.nl/privacyverklaring/) (Dutch).
 
 ## Open source
 
 ### [Linked Camera](https://github.com/UrbanVue/linked_camera)
 
-A lightweight, privacy-aware Android camera app for field data collection with automatic Nextcloud upload and offline queue management. Available on Google Play.
+A lightweight, privacy-aware Android camera app for field data collection with automatic
+Nextcloud upload and offline queue management. Available on Google Play.
 
 License: GPLv3
 
@@ -55,22 +78,22 @@ License: GPLv3
 
 | App | Platform | Use case |
 |---|---|---|
-| [UrbanVue Camera](https://apps.apple.com/us/app/urbanvue-camera/id6760187947) | iOS | Manual street imagery capture with GPS tagging |
-| [UrbanVue Camera](https://play.google.com/store/apps/details?id=nl.urbanvue.camera) | Android | Manual street imagery capture with GPS tagging |
-| [UrbanVue Camera Pro](https://play.google.com/store/apps/details?id=nl.urbanvue.camerapro) | Android | Professional in-vehicle capture with interval shooting, manual controls, speed gate |
+| [UrbanVue Camera](https://apps.apple.com/us/app/urbanvue-camera/id6760187947) | iOS | Street imagery capture on foot, with GPS tagging |
+| [UrbanVue Camera](https://play.google.com/store/apps/details?id=nl.urbanvue.camera) | Android | Street imagery capture on foot, with GPS tagging |
+| [UrbanVue Camera Pro](https://play.google.com/store/apps/details?id=nl.urbanvue.camerapro) | Android | In-vehicle capture with interval shooting, manual controls and a speed gate |
 | [Linked Camera](https://github.com/UrbanVue/linked_camera) | Android | Open-source field capture with Nextcloud workflow |
 
-## Target users
+## Who we work for
 
 - Dutch municipalities (gemeenten)
+- Provinces and water boards (provincies en waterschappen)
 - Public space contractors (aannemers openbare ruimte)
-- Asset managers (assetbeheerders)
-- Infrastructure consultancies
+- Asset managers and infrastructure consultancies
 
 ## Get in touch
 
 - **Website:** [urbanvue.nl](https://urbanvue.nl)
-- **Demo aanvragen:** [urbanvue.nl/aan-de-slag](https://urbanvue.nl/aan-de-slag)
+- **Plan a demo:** [urbanvue.nl/aan-de-slag](https://urbanvue.nl/aan-de-slag)
 - **Email:** info@urbanvue.nl
 - **LinkedIn:** [UrbanVue B.V.](https://www.linkedin.com/company/urbanvue-bv)
 - **YouTube:** [@urbanvue-bv](https://www.youtube.com/@urbanvue-bv)
@@ -80,6 +103,6 @@ License: GPLv3
 <div align="center">
 
 **Rotterdam, the Netherlands**
-*Computer vision for the public space, aligned with CROW standards.*
+*AI inspection of public space, above and below ground.*
 
 </div>
