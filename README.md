@@ -29,7 +29,7 @@ the photo. Our own quality rating runs from A to D.
 The model reviews CCTV inspection footage and suggests defect codes from EN 13508-2:
 cracks and fractures, root intrusion, infiltration, deposits, connections and surface
 damage. The inspector decides. This is [RIO](https://urbanvue.nl/rio/), from inspection
-footage to report on one screen. *(in development)*
+footage to report on one screen.
 
 ### Roads
 
@@ -99,12 +99,16 @@ License: GPLv3
 
 ## Research
 
-- Elmi Anaraki, K. (2026). *Segment-level severity from monocular dashcam imagery: a CROW-
-  and PAS 2161-aligned pipeline for municipal pavement management.* Preprint, Zenodo.
-  [doi:10.5281/zenodo.20276114](https://doi.org/10.5281/zenodo.20276114)
-- Founder Kambiz Elmi Anaraki on [ORCID](https://orcid.org/0009-0005-4927-9692) and
-  [Google Scholar](https://scholar.google.com/citations?user=4j-c-UIAAAAJ)
-- Our QGIS plugins can be cited: use *Cite this repository* on their GitHub pages.
+- Elmi Anaraki, K. (2026). *Segment-level pavement condition under BSI PAS 2161:2024 from
+  monocular vehicle imagery: a municipal and a provincial road.* Preprint v2, Zenodo.
+  [doi:10.5281/zenodo.25301425](https://doi.org/10.5281/zenodo.25301425)
+- Elmi Anaraki, K., & UrbanVue B.V. (2026). *RibX Viewer & Controle* (QGIS plugin). Zenodo.
+  [doi:10.5281/zenodo.25302231](https://doi.org/10.5281/zenodo.25302231)
+- Elmi Anaraki, K., & UrbanVue B.V. (2026). *BEFDSS Viewer & Controle* (QGIS plugin). Zenodo.
+  [doi:10.5281/zenodo.25302233](https://doi.org/10.5281/zenodo.25302233)
+- Founder Kambiz Elmi Anaraki on [ORCID](https://orcid.org/0009-0005-4927-9692),
+  [Google Scholar](https://scholar.google.com/citations?user=4j-c-UIAAAAJ) and
+  [ResearchGate](https://www.researchgate.net/profile/Kambiz-Elmi-Anaraki)
 
 ## Who we work for
 
