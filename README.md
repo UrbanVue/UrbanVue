@@ -28,7 +28,8 @@ the photo. Our own quality rating runs from A to D.
 
 The model reviews CCTV inspection footage and suggests defect codes from EN 13508-2:
 cracks and fractures, root intrusion, infiltration, deposits, connections and surface
-damage. The inspector decides. *(proof of concept)*
+damage. The inspector decides. This is [RIO](https://urbanvue.nl/rio/), from inspection
+footage to report on one screen. *(in development)*
 
 ### Roads
 
@@ -67,6 +68,19 @@ Details: [privacy statement](https://urbanvue.nl/privacyverklaring/) (Dutch).
 
 ## Open source
 
+### [RibX Viewer & Controle](https://github.com/UrbanVue/ribx-viewer)
+
+QGIS plugin that puts a RibX sewer inspection file (1.3 and 1.5.1, the Dutch exchange
+format) on the map and shows what is missing from the delivery. Free, in the
+[QGIS plugin repository](https://plugins.qgis.org/plugins/ribx_viewer/). Guide (Dutch):
+[RibX in QGIS](https://urbanvue.nl/ribx-in-qgis/).
+
+### [BEFDSS Viewer & Controle](https://github.com/UrbanVue/befdss-viewer)
+
+The same for BEFDSS, the Belgian exchange format: pipes and observations on the map in
+Lambert 72, with a lookup in the Rioolinventaris Vlaanderen for pipes without coordinates.
+Free, in the [QGIS plugin repository](https://plugins.qgis.org/plugins/befdss_viewer/).
+
 ### [Linked Camera](https://github.com/UrbanVue/linked_camera)
 
 A lightweight, privacy-aware Android camera app for field data collection with automatic
@@ -83,6 +97,15 @@ License: GPLv3
 | [UrbanVue Camera Pro](https://play.google.com/store/apps/details?id=nl.urbanvue.camerapro) | Android | In-vehicle capture with interval shooting, manual controls and a speed gate |
 | [Linked Camera](https://github.com/UrbanVue/linked_camera) | Android | Open-source field capture with Nextcloud workflow |
 
+## Research
+
+- Elmi Anaraki, K. (2026). *Segment-level severity from monocular dashcam imagery: a CROW-
+  and PAS 2161-aligned pipeline for municipal pavement management.* Preprint, Zenodo.
+  [doi:10.5281/zenodo.20276114](https://doi.org/10.5281/zenodo.20276114)
+- Founder Kambiz Elmi Anaraki on [ORCID](https://orcid.org/0009-0005-4927-9692) and
+  [Google Scholar](https://scholar.google.com/citations?user=4j-c-UIAAAAJ)
+- Our QGIS plugins can be cited: use *Cite this repository* on their GitHub pages.
+
 ## Who we work for
 
 - Dutch municipalities (gemeenten)
@@ -93,7 +116,8 @@ License: GPLv3
 ## Get in touch
 
 - **Website:** [urbanvue.nl](https://urbanvue.nl)
-- **Plan a demo:** [urbanvue.nl/aan-de-slag](https://urbanvue.nl/aan-de-slag)
+- **Plan a demo:** [urbanvue.nl/demo](https://urbanvue.nl/demo/)
+- **Free QGIS plugins:** [RibX in QGIS](https://urbanvue.nl/ribx-in-qgis/)
 - **Email:** info@urbanvue.nl
 - **LinkedIn:** [UrbanVue B.V.](https://www.linkedin.com/company/urbanvue-bv)
 - **YouTube:** [@urbanvue-bv](https://www.youtube.com/@urbanvue-bv)
